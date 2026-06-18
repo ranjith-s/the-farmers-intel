@@ -1,0 +1,11 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp/scratch files
+temp.json
+sample_response.json

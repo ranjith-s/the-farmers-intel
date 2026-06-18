@@ -1,0 +1,3052 @@
+{
+    "Andaman and Nicobar": {
+        "Districts": [
+            "Nicobar",
+            "North and Middle Andaman",
+            "South Andaman"
+        ],
+        "DistrictDetails": {
+            "South Andaman": {
+                "District_count": 5883
+            },
+            "North and Middle Andaman": {
+                "District_count": 5564
+            },
+            "Nicobar": {
+                "District_count": 3860
+            }
+        }
+    },
+    "Andhra Pradesh": {
+        "Districts": [
+            "Alluri Sitharama Raju",
+            "Anakapally",
+            "Anantapur",
+            "Ananthapuramu",
+            "Annamayya",
+            "Bapatla",
+            "Chittor",
+            "Cuddapah",
+            "Dr.B.R.A.Konaseema",
+            "East Godavari",
+            "Eluru",
+            "Guntur",
+            "Kakinada",
+            "Krishna",
+            "Kurnool",
+            "NTR",
+            "Nellore",
+            "Palnadu",
+            "Polavaram",
+            "Prakasam",
+            "SPSR Nellore",
+            "Sri Sathya Sai",
+            "Srikakulam",
+            "Tirupathi",
+            "Vijayanagaram",
+            "Visakhapatnam",
+            "West Godavari",
+            "YSR Kadapa"
+        ],
+        "DistrictDetails": {
+            "Kurnool": {
+                "District_count": 235854
+            },
+            "Krishna": {
+                "District_count": 232034
+            },
+            "West Godavari": {
+                "District_count": 174531
+            },
+            "East Godavari": {
+                "District_count": 168743
+            },
+            "Prakasam": {
+                "District_count": 163085
+            },
+            "Guntur": {
+                "District_count": 154029
+            },
+            "Chittor": {
+                "District_count": 146052
+            },
+            "Anantapur": {
+                "District_count": 144175
+            },
+            "Cuddapah": {
+                "District_count": 133289
+            },
+            "Vijayanagaram": {
+                "District_count": 105999
+            },
+            "Visakhapatnam": {
+                "District_count": 77420
+            },
+            "Nellore": {
+                "District_count": 68499
+            },
+            "Srikakulam": {
+                "District_count": 62747
+            },
+            "Annamayya": {
+                "District_count": 469
+            },
+            "Dr.B.R.A.Konaseema": {
+                "District_count": 364
+            },
+            "Palnadu": {
+                "District_count": 302
+            },
+            "Tirupathi": {
+                "District_count": 246
+            },
+            "NTR": {
+                "District_count": 195
+            },
+            "Eluru": {
+                "District_count": 186
+            },
+            "Anakapally": {
+                "District_count": 149
+            },
+            "Sri Sathya Sai": {
+                "District_count": 131
+            },
+            "YSR Kadapa": {
+                "District_count": 101
+            },
+            "Ananthapuramu": {
+                "District_count": 89
+            },
+            "SPSR Nellore": {
+                "District_count": 87
+            },
+            "Bapatla": {
+                "District_count": 80
+            },
+            "Alluri Sitharama Raju": {
+                "District_count": 70
+            },
+            "Kakinada": {
+                "District_count": 35
+            },
+            "Polavaram": {
+                "District_count": 4
+            }
+        }
+    },
+    "Arunachal Pradesh": {
+        "Districts": [
+            "Changlang",
+            "East Siang",
+            "Lohit",
+            "Lower Dibang Valley",
+            "Lower Subansiri",
+            "Papum Pore",
+            "Tawang",
+            "Tirap",
+            "Upper Subansiri",
+            "West Kameng",
+            "West Siang"
+        ],
+        "DistrictDetails": {
+            "Tirap": {
+                "District_count": 1077
+            },
+            "Tawang": {
+                "District_count": 938
+            },
+            "Papum Pore": {
+                "District_count": 823
+            },
+            "Lower Subansiri": {
+                "District_count": 393
+            },
+            "East Siang": {
+                "District_count": 378
+            },
+            "Lower Dibang Valley": {
+                "District_count": 7
+            },
+            "Changlang": {
+                "District_count": 5
+            },
+            "Lohit": {
+                "District_count": 2
+            },
+            "Upper Subansiri": {
+                "District_count": 2
+            },
+            "West Kameng": {
+                "District_count": 1
+            },
+            "West Siang": {
+                "District_count": 1
+            }
+        }
+    },
+    "Assam": {
+        "Districts": [
+            "BONGAIGAON",
+            "Barpeta",
+            "Bongaigaon",
+            "Cachar",
+            "Darrang",
+            "Dhemaji",
+            "Dhubri",
+            "Dibrugarh",
+            "Goalpara",
+            "Golaghat",
+            "Hailakandi",
+            "Hojai",
+            "Jorhat",
+            "Kamrup",
+            "Karbi Anglong",
+            "Karimganj",
+            "Kokrajhar",
+            "Lakhimpur",
+            "MORIGAON",
+            "Morigaon",
+            "Nagaon",
+            "Nalbari",
+            "Sibsagar",
+            "Sonitpur",
+            "Tinsukia"
+        ],
+        "DistrictDetails": {
+            "Kamrup": {
+                "District_count": 106892
+            },
+            "Barpeta": {
+                "District_count": 63660
+            },
+            "Darrang": {
+                "District_count": 56144
+            },
+            "Nagaon": {
+                "District_count": 49300
+            },
+            "Cachar": {
+                "District_count": 39781
+            },
+            "Goalpara": {
+                "District_count": 22809
+            },
+            "Dhubri": {
+                "District_count": 20580
+            },
+            "Jorhat": {
+                "District_count": 19190
+            },
+            "Golaghat": {
+                "District_count": 17845
+            },
+            "Nalbari": {
+                "District_count": 16536
+            },
+            "Sibsagar": {
+                "District_count": 16465
+            },
+            "Sonitpur": {
+                "District_count": 15345
+            },
+            "BONGAIGAON": {
+                "District_count": 14631
+            },
+            "Dibrugarh": {
+                "District_count": 14086
+            },
+            "Lakhimpur": {
+                "District_count": 12794
+            },
+            "Hailakandi": {
+                "District_count": 10546
+            },
+            "Dhemaji": {
+                "District_count": 9978
+            },
+            "Karimganj": {
+                "District_count": 9172
+            },
+            "Tinsukia": {
+                "District_count": 8827
+            },
+            "Kokrajhar": {
+                "District_count": 5483
+            },
+            "MORIGAON": {
+                "District_count": 2431
+            },
+            "Karbi Anglong": {
+                "District_count": 2355
+            },
+            "Hojai": {
+                "District_count": 427
+            },
+            "Morigaon": {
+                "District_count": 106
+            },
+            "Bongaigaon": {
+                "District_count": 71
+            }
+        }
+    },
+    "Bihar": {
+        "Districts": [
+            "Araria",
+            "Arwal",
+            "Aurangabad",
+            "Banka",
+            "Begusarai",
+            "Bhagalpur",
+            "Bhojpur",
+            "Buxar",
+            "Chhapra",
+            "Darbhanga",
+            "East Champaran/ Motihari",
+            "Gaya",
+            "Gopalgang",
+            "Jamui",
+            "Jehanabad",
+            "Kaimur/Bhabhua",
+            "Kaithar",
+            "Khagaria",
+            "Kishanganj",
+            "Luckeesarai",
+            "Madhepura",
+            "Madhubani",
+            "Munghair",
+            "Muzaffarpur",
+            "Nalanda",
+            "Nawada",
+            "Patna",
+            "Purnea",
+            "Rohtas",
+            "Saharsa",
+            "Samastipur",
+            "Saran",
+            "Sheikhpura",
+            "Sheohar",
+            "Sitamarhi",
+            "Siwan",
+            "Supaul",
+            "Vaishali",
+            "West Chambaran"
+        ],
+        "DistrictDetails": {
+            "Bhagalpur": {
+                "District_count": 31673
+            },
+            "Patna": {
+                "District_count": 23588
+            },
+            "Rohtas": {
+                "District_count": 15837
+            },
+            "Kishanganj": {
+                "District_count": 15110
+            },
+            "Vaishali": {
+                "District_count": 12425
+            },
+            "Gaya": {
+                "District_count": 10787
+            },
+            "Araria": {
+                "District_count": 10653
+            },
+            "Muzaffarpur": {
+                "District_count": 10629
+            },
+            "East Champaran/ Motihari": {
+                "District_count": 10407
+            },
+            "Begusarai": {
+                "District_count": 9964
+            },
+            "Aurangabad": {
+                "District_count": 9176
+            },
+            "Samastipur": {
+                "District_count": 8485
+            },
+            "Madhubani": {
+                "District_count": 7988
+            },
+            "Madhepura": {
+                "District_count": 7606
+            },
+            "Nalanda": {
+                "District_count": 7318
+            },
+            "Kaimur/Bhabhua": {
+                "District_count": 7055
+            },
+            "Khagaria": {
+                "District_count": 6984
+            },
+            "Sheikhpura": {
+                "District_count": 6588
+            },
+            "Purnea": {
+                "District_count": 6529
+            },
+            "Nawada": {
+                "District_count": 6418
+            },
+            "Darbhanga": {
+                "District_count": 6214
+            },
+            "Bhojpur": {
+                "District_count": 5871
+            },
+            "Supaul": {
+                "District_count": 5737
+            },
+            "Chhapra": {
+                "District_count": 5523
+            },
+            "Buxar": {
+                "District_count": 4786
+            },
+            "Siwan": {
+                "District_count": 4637
+            },
+            "Munghair": {
+                "District_count": 4430
+            },
+            "Saharsa": {
+                "District_count": 3751
+            },
+            "West Chambaran": {
+                "District_count": 3729
+            },
+            "Jamui": {
+                "District_count": 3292
+            },
+            "Kaithar": {
+                "District_count": 3187
+            },
+            "Sitamarhi": {
+                "District_count": 3019
+            },
+            "Luckeesarai": {
+                "District_count": 2827
+            },
+            "Sheohar": {
+                "District_count": 2583
+            },
+            "Banka": {
+                "District_count": 2041
+            },
+            "Gopalgang": {
+                "District_count": 1820
+            },
+            "Jehanabad": {
+                "District_count": 1573
+            },
+            "Arwal": {
+                "District_count": 775
+            },
+            "Saran": {
+                "District_count": 565
+            }
+        }
+    },
+    "Chandigarh": {
+        "Districts": [
+            "Chandigarh"
+        ],
+        "DistrictDetails": {
+            "Chandigarh": {
+                "District_count": 41348
+            }
+        }
+    },
+    "Chattisgarh": {
+        "Districts": [
+            "Balod",
+            "Balodabazar",
+            "Balrampur",
+            "Bastar",
+            "Bemetara",
+            "Bijapur",
+            "Bilaspur",
+            "Dantewada",
+            "Dhamtari",
+            "Durg",
+            "Gariyaband",
+            "Janjgir",
+            "Jashpur",
+            "Kabirdham",
+            "Kanker",
+            "Kondagaon",
+            "Korba",
+            "Koria",
+            "Mahasamund",
+            "Mungeli",
+            "Narayanpur",
+            "Raigarh",
+            "Raipur",
+            "Rajnandgaon",
+            "Sukma",
+            "Surajpur",
+            "Surguja"
+        ],
+        "DistrictDetails": {
+            "Rajnandgaon": {
+                "District_count": 146148
+            },
+            "Bilaspur": {
+                "District_count": 78233
+            },
+            "Balodabazar": {
+                "District_count": 75821
+            },
+            "Durg": {
+                "District_count": 73424
+            },
+            "Dhamtari": {
+                "District_count": 73113
+            },
+            "Raipur": {
+                "District_count": 65931
+            },
+            "Mahasamund": {
+                "District_count": 61314
+            },
+            "Kanker": {
+                "District_count": 56576
+            },
+            "Kondagaon": {
+                "District_count": 53055
+            },
+            "Raigarh": {
+                "District_count": 45537
+            },
+            "Mungeli": {
+                "District_count": 45470
+            },
+            "Gariyaband": {
+                "District_count": 32970
+            },
+            "Kabirdham": {
+                "District_count": 31070
+            },
+            "Bastar": {
+                "District_count": 28053
+            },
+            "Janjgir": {
+                "District_count": 23576
+            },
+            "Balod": {
+                "District_count": 23194
+            },
+            "Jashpur": {
+                "District_count": 22624
+            },
+            "Balrampur": {
+                "District_count": 13679
+            },
+            "Surguja": {
+                "District_count": 13596
+            },
+            "Bemetara": {
+                "District_count": 12293
+            },
+            "Koria": {
+                "District_count": 12012
+            },
+            "Surajpur": {
+                "District_count": 11896
+            },
+            "Sukma": {
+                "District_count": 11634
+            },
+            "Bijapur": {
+                "District_count": 9422
+            },
+            "Dantewada": {
+                "District_count": 9068
+            },
+            "Narayanpur": {
+                "District_count": 8877
+            },
+            "Korba": {
+                "District_count": 6541
+            }
+        }
+    },
+    "Goa": {
+        "Districts": [
+            "North Goa",
+            "South Goa"
+        ],
+        "DistrictDetails": {
+            "North Goa": {
+                "District_count": 93010
+            },
+            "South Goa": {
+                "District_count": 52337
+            }
+        }
+    },
+    "Gujarat": {
+        "Districts": [
+            "Ahmedabad",
+            "Amreli",
+            "Anand",
+            "Banaskanth",
+            "Bharuch",
+            "Bhavnagar",
+            "Botad",
+            "Chhota Udaipur",
+            "Dahod",
+            "Dang",
+            "Devbhumi Dwarka",
+            "Gandhinagar",
+            "Gir Somnath",
+            "Jamnagar",
+            "Junagarh",
+            "Kachchh",
+            "Kheda",
+            "Mehsana",
+            "Morbi",
+            "Narmada",
+            "Navsari",
+            "Panchmahals",
+            "Patan",
+            "Porbandar",
+            "Rajkot",
+            "Sabarkantha",
+            "Surat",
+            "Surendranagar",
+            "The Dangs",
+            "Vadodara(Baroda)",
+            "Valsad"
+        ],
+        "DistrictDetails": {
+            "Vadodara(Baroda)": {
+                "District_count": 503929
+            },
+            "Rajkot": {
+                "District_count": 473013
+            },
+            "Surat": {
+                "District_count": 376520
+            },
+            "Ahmedabad": {
+                "District_count": 339959
+            },
+            "Banaskanth": {
+                "District_count": 338530
+            },
+            "Amreli": {
+                "District_count": 306361
+            },
+            "Dahod": {
+                "District_count": 302511
+            },
+            "Mehsana": {
+                "District_count": 252631
+            },
+            "Sabarkantha": {
+                "District_count": 252298
+            },
+            "Bharuch": {
+                "District_count": 227180
+            },
+            "Morbi": {
+                "District_count": 186139
+            },
+            "Junagarh": {
+                "District_count": 186111
+            },
+            "Gandhinagar": {
+                "District_count": 179806
+            },
+            "Kheda": {
+                "District_count": 164778
+            },
+            "Patan": {
+                "District_count": 163416
+            },
+            "Surendranagar": {
+                "District_count": 156317
+            },
+            "Jamnagar": {
+                "District_count": 150058
+            },
+            "Bhavnagar": {
+                "District_count": 135601
+            },
+            "Anand": {
+                "District_count": 125153
+            },
+            "Navsari": {
+                "District_count": 119848
+            },
+            "Gir Somnath": {
+                "District_count": 96981
+            },
+            "Kachchh": {
+                "District_count": 74314
+            },
+            "Botad": {
+                "District_count": 69471
+            },
+            "Porbandar": {
+                "District_count": 54186
+            },
+            "Panchmahals": {
+                "District_count": 54041
+            },
+            "Valsad": {
+                "District_count": 35211
+            },
+            "Chhota Udaipur": {
+                "District_count": 20026
+            },
+            "Devbhumi Dwarka": {
+                "District_count": 15843
+            },
+            "Narmada": {
+                "District_count": 3591
+            },
+            "The Dangs": {
+                "District_count": 648
+            },
+            "Dang": {
+                "District_count": 155
+            }
+        }
+    },
+    "Haryana": {
+        "Districts": [
+            "Ambala",
+            "Bhiwani",
+            "Faridabad",
+            "Fatehabad",
+            "Gurgaon",
+            "Hissar",
+            "Jhajar",
+            "Jind",
+            "Kaithal",
+            "Karnal",
+            "Kurukshetra",
+            "Mahendragarh-Narnaul",
+            "Mewat",
+            "Palwal",
+            "Panchkula",
+            "Panipat",
+            "Rewari",
+            "Rohtak",
+            "Sirsa",
+            "Sonipat",
+            "Yamuna Nagar"
+        ],
+        "DistrictDetails": {
+            "Ambala": {
+                "District_count": 541079
+            },
+            "Yamuna Nagar": {
+                "District_count": 475131
+            },
+            "Kurukshetra": {
+                "District_count": 385481
+            },
+            "Fatehabad": {
+                "District_count": 340523
+            },
+            "Hissar": {
+                "District_count": 300149
+            },
+            "Mahendragarh-Narnaul": {
+                "District_count": 250140
+            },
+            "Sirsa": {
+                "District_count": 215129
+            },
+            "Karnal": {
+                "District_count": 201638
+            },
+            "Sonipat": {
+                "District_count": 189027
+            },
+            "Gurgaon": {
+                "District_count": 165083
+            },
+            "Faridabad": {
+                "District_count": 152792
+            },
+            "Panipat": {
+                "District_count": 114413
+            },
+            "Bhiwani": {
+                "District_count": 113142
+            },
+            "Jind": {
+                "District_count": 109381
+            },
+            "Kaithal": {
+                "District_count": 103460
+            },
+            "Rohtak": {
+                "District_count": 100875
+            },
+            "Jhajar": {
+                "District_count": 95948
+            },
+            "Panchkula": {
+                "District_count": 90861
+            },
+            "Mewat": {
+                "District_count": 87157
+            },
+            "Palwal": {
+                "District_count": 83016
+            },
+            "Rewari": {
+                "District_count": 38593
+            }
+        }
+    },
+    "Himachal Pradesh": {
+        "Districts": [
+            "Bilaspur",
+            "Chamba",
+            "Hamirpur",
+            "Kangra",
+            "Kullu",
+            "Mandi",
+            "Shimla",
+            "Sirmore",
+            "Solan",
+            "Una"
+        ],
+        "DistrictDetails": {
+            "Kangra": {
+                "District_count": 584756
+            },
+            "Mandi": {
+                "District_count": 297448
+            },
+            "Kullu": {
+                "District_count": 291593
+            },
+            "Hamirpur": {
+                "District_count": 195432
+            },
+            "Una": {
+                "District_count": 172991
+            },
+            "Sirmore": {
+                "District_count": 145629
+            },
+            "Solan": {
+                "District_count": 145520
+            },
+            "Shimla": {
+                "District_count": 80411
+            },
+            "Bilaspur": {
+                "District_count": 78460
+            },
+            "Chamba": {
+                "District_count": 66530
+            }
+        }
+    },
+    "Jammu and Kashmir": {
+        "Districts": [
+            "Anantnag",
+            "Badgam",
+            "Baramulla",
+            "Budgam",
+            "Ganderbal",
+            "Jammu",
+            "Kathua",
+            "Kulgam",
+            "Kupwara",
+            "Pulwama",
+            "Rajouri",
+            "Ramban",
+            "Shopian",
+            "Srinagar",
+            "Udhampur"
+        ],
+        "DistrictDetails": {
+            "Jammu": {
+                "District_count": 262061
+            },
+            "Udhampur": {
+                "District_count": 102549
+            },
+            "Kathua": {
+                "District_count": 86291
+            },
+            "Srinagar": {
+                "District_count": 62420
+            },
+            "Rajouri": {
+                "District_count": 28689
+            },
+            "Anantnag": {
+                "District_count": 20155
+            },
+            "Pulwama": {
+                "District_count": 11055
+            },
+            "Baramulla": {
+                "District_count": 4778
+            },
+            "Badgam": {
+                "District_count": 4401
+            },
+            "Kupwara": {
+                "District_count": 730
+            },
+            "Shopian": {
+                "District_count": 272
+            },
+            "Kulgam": {
+                "District_count": 112
+            },
+            "Ramban": {
+                "District_count": 64
+            },
+            "Ganderbal": {
+                "District_count": 49
+            },
+            "Budgam": {
+                "District_count": 43
+            }
+        }
+    },
+    "Jharkhand": {
+        "Districts": [
+            "Bokaro",
+            "Deogarh",
+            "Dhanbad",
+            "Dumka",
+            "East Singhbhum",
+            "Garhwa",
+            "Giridih",
+            "Godda",
+            "Gumla",
+            "Hazaribagh",
+            "Jamtara",
+            "Koderma",
+            "Latehar",
+            "Lohardaga",
+            "Pakur",
+            "Palamu",
+            "Ranchi",
+            "Sahebgang",
+            "Saraikela(Kharsanwa)",
+            "Simdega",
+            "West Singbhum"
+        ],
+        "DistrictDetails": {
+            "Ranchi": {
+                "District_count": 130458
+            },
+            "Garhwa": {
+                "District_count": 90183
+            },
+            "Deogarh": {
+                "District_count": 61995
+            },
+            "Lohardaga": {
+                "District_count": 59186
+            },
+            "Simdega": {
+                "District_count": 56066
+            },
+            "East Singhbhum": {
+                "District_count": 51155
+            },
+            "Dhanbad": {
+                "District_count": 49311
+            },
+            "Sahebgang": {
+                "District_count": 49130
+            },
+            "Gumla": {
+                "District_count": 45284
+            },
+            "Pakur": {
+                "District_count": 45257
+            },
+            "Saraikela(Kharsanwa)": {
+                "District_count": 42927
+            },
+            "West Singbhum": {
+                "District_count": 41511
+            },
+            "Hazaribagh": {
+                "District_count": 38053
+            },
+            "Giridih": {
+                "District_count": 37307
+            },
+            "Palamu": {
+                "District_count": 37307
+            },
+            "Latehar": {
+                "District_count": 35010
+            },
+            "Koderma": {
+                "District_count": 27543
+            },
+            "Bokaro": {
+                "District_count": 25370
+            },
+            "Jamtara": {
+                "District_count": 24910
+            },
+            "Godda": {
+                "District_count": 16977
+            },
+            "Dumka": {
+                "District_count": 15611
+            }
+        }
+    },
+    "Karnataka": {
+        "Districts": [
+            "Bagalkot",
+            "Bangalore",
+            "Belagavi",
+            "Belgaum",
+            "Bellary",
+            "Bengaluru",
+            "Bengaluru Rural",
+            "Bengaluru South",
+            "Bidar",
+            "Bijapur",
+            "Chamarajanagar",
+            "Chamrajnagar",
+            "Chikkaballapur",
+            "Chikkamagaluru",
+            "Chikmagalur",
+            "Chitradurga",
+            "Dakshina Kannada",
+            "Davangere",
+            "Dharwad",
+            "Gadag",
+            "Hassan",
+            "Haveri",
+            "Kalaburagi",
+            "Kalburgi",
+            "Karwar(Uttar Kannad)",
+            "Kodagu",
+            "Kolar",
+            "Koppal",
+            "Madikeri(Kodagu)",
+            "Mandya",
+            "Mangalore(Dakshin Kannad)",
+            "Mysore",
+            "Mysuru",
+            "Raichur",
+            "Shimoga",
+            "Shivamogga",
+            "Tumakuru",
+            "Tumkur",
+            "Udupi",
+            "Uttara Kannada",
+            "Vijayanagara",
+            "Vijayapura",
+            "Yadgir",
+            "Yadgiri"
+        ],
+        "DistrictDetails": {
+            "Bangalore": {
+                "District_count": 696664
+            },
+            "Kolar": {
+                "District_count": 386451
+            },
+            "Mysore": {
+                "District_count": 321432
+            },
+            "Shimoga": {
+                "District_count": 218350
+            },
+            "Davangere": {
+                "District_count": 163311
+            },
+            "Hassan": {
+                "District_count": 160634
+            },
+            "Gadag": {
+                "District_count": 157380
+            },
+            "Chikmagalur": {
+                "District_count": 157171
+            },
+            "Karwar(Uttar Kannad)": {
+                "District_count": 143554
+            },
+            "Mangalore(Dakshin Kannad)": {
+                "District_count": 142413
+            },
+            "Mandya": {
+                "District_count": 113010
+            },
+            "Dharwad": {
+                "District_count": 108581
+            },
+            "Bellary": {
+                "District_count": 108196
+            },
+            "Bidar": {
+                "District_count": 102207
+            },
+            "Tumkur": {
+                "District_count": 100752
+            },
+            "Belgaum": {
+                "District_count": 99302
+            },
+            "Udupi": {
+                "District_count": 98801
+            },
+            "Raichur": {
+                "District_count": 93285
+            },
+            "Kalburgi": {
+                "District_count": 81891
+            },
+            "Chamrajnagar": {
+                "District_count": 81615
+            },
+            "Haveri": {
+                "District_count": 74091
+            },
+            "Bagalkot": {
+                "District_count": 60285
+            },
+            "Koppal": {
+                "District_count": 57980
+            },
+            "Bijapur": {
+                "District_count": 57835
+            },
+            "Chitradurga": {
+                "District_count": 50962
+            },
+            "Madikeri(Kodagu)": {
+                "District_count": 29378
+            },
+            "Yadgiri": {
+                "District_count": 20086
+            },
+            "Chikkaballapur": {
+                "District_count": 5025
+            },
+            "Bengaluru": {
+                "District_count": 4665
+            },
+            "Mysuru": {
+                "District_count": 4247
+            },
+            "Shivamogga": {
+                "District_count": 3123
+            },
+            "Bengaluru South": {
+                "District_count": 2698
+            },
+            "Kalaburagi": {
+                "District_count": 1928
+            },
+            "Chikkamagaluru": {
+                "District_count": 1827
+            },
+            "Tumakuru": {
+                "District_count": 1653
+            },
+            "Uttara Kannada": {
+                "District_count": 1611
+            },
+            "Chamarajanagar": {
+                "District_count": 1421
+            },
+            "Vijayapura": {
+                "District_count": 1233
+            },
+            "Bengaluru Rural": {
+                "District_count": 1226
+            },
+            "Belagavi": {
+                "District_count": 1224
+            },
+            "Vijayanagara": {
+                "District_count": 1162
+            },
+            "Dakshina Kannada": {
+                "District_count": 790
+            },
+            "Yadgir": {
+                "District_count": 416
+            },
+            "Kodagu": {
+                "District_count": 173
+            }
+        }
+    },
+    "Kerala": {
+        "Districts": [
+            "Alappuzha",
+            "Alleppey",
+            "Ernakulam",
+            "Idukki",
+            "Kannur",
+            "Kasargod",
+            "Kollam",
+            "Kottayam",
+            "Kozhikode(Calicut)",
+            "Malappuram",
+            "Palakad",
+            "Pathanamthitta",
+            "Thirssur",
+            "Thiruvananthapuram",
+            "Wayanad"
+        ],
+        "DistrictDetails": {
+            "Alappuzha": {
+                "District_count": 764353
+            },
+            "Malappuram": {
+                "District_count": 764084
+            },
+            "Ernakulam": {
+                "District_count": 755082
+            },
+            "Palakad": {
+                "District_count": 693324
+            },
+            "Kottayam": {
+                "District_count": 597803
+            },
+            "Thiruvananthapuram": {
+                "District_count": 525669
+            },
+            "Kollam": {
+                "District_count": 494104
+            },
+            "Kozhikode(Calicut)": {
+                "District_count": 469382
+            },
+            "Thirssur": {
+                "District_count": 427557
+            },
+            "Idukki": {
+                "District_count": 413896
+            },
+            "Kasargod": {
+                "District_count": 310611
+            },
+            "Pathanamthitta": {
+                "District_count": 196961
+            },
+            "Kannur": {
+                "District_count": 157287
+            },
+            "Wayanad": {
+                "District_count": 133062
+            },
+            "Alleppey": {
+                "District_count": 11684
+            }
+        }
+    },
+    "Keralam": {
+        "Districts": [
+            "Alappuzha",
+            "Ernakulam",
+            "Idukki",
+            "Kannur",
+            "Kasargod",
+            "Kollam",
+            "Kottayam",
+            "Kozhikode(Calicut)",
+            "Malappuram",
+            "Palakad",
+            "Pathanamthitta",
+            "Thirssur",
+            "Thiruvananthapuram",
+            "Wayanad"
+        ],
+        "DistrictDetails": {
+            "Ernakulam": {
+                "District_count": 14951
+            },
+            "Palakad": {
+                "District_count": 14385
+            },
+            "Thiruvananthapuram": {
+                "District_count": 12910
+            },
+            "Kottayam": {
+                "District_count": 10511
+            },
+            "Malappuram": {
+                "District_count": 9452
+            },
+            "Kollam": {
+                "District_count": 9391
+            },
+            "Alappuzha": {
+                "District_count": 8256
+            },
+            "Kozhikode(Calicut)": {
+                "District_count": 7972
+            },
+            "Thirssur": {
+                "District_count": 7018
+            },
+            "Idukki": {
+                "District_count": 6000
+            },
+            "Kasargod": {
+                "District_count": 4802
+            },
+            "Kannur": {
+                "District_count": 3795
+            },
+            "Pathanamthitta": {
+                "District_count": 3297
+            },
+            "Wayanad": {
+                "District_count": 2584
+            }
+        }
+    },
+    "Madhya Pradesh": {
+        "Districts": [
+            "Agar Malwa",
+            "Alirajpur",
+            "Anupur",
+            "Ashoknagar",
+            "Badwani",
+            "Balaghat",
+            "Betul",
+            "Bhind",
+            "Bhopal",
+            "Burhanpur",
+            "Chhatarpur",
+            "Chhindwara",
+            "Damoh",
+            "Datia",
+            "Dewas",
+            "Dhar",
+            "Dindori",
+            "Guna",
+            "Gwalior",
+            "Harda",
+            "Hoshangabad",
+            "Indore",
+            "Jabalpur",
+            "Jhabua",
+            "Katni",
+            "Khandwa",
+            "Khargone",
+            "Mandla",
+            "Mandsaur",
+            "Morena",
+            "Narsinghpur",
+            "Neemuch",
+            "Panna",
+            "Raisen",
+            "Rajgarh",
+            "Ratlam",
+            "Rewa",
+            "Sagar",
+            "Satna",
+            "Sehore",
+            "Seoni",
+            "Shajapur",
+            "Shehdol",
+            "Sheopur",
+            "Shivpuri",
+            "Sidhi",
+            "Singroli",
+            "Tikamgarh",
+            "Ujjain",
+            "Umariya",
+            "Vidisha"
+        ],
+        "DistrictDetails": {
+            "Shajapur": {
+                "District_count": 344124
+            },
+            "Dhar": {
+                "District_count": 291824
+            },
+            "Sagar": {
+                "District_count": 283705
+            },
+            "Dewas": {
+                "District_count": 279664
+            },
+            "Rajgarh": {
+                "District_count": 271448
+            },
+            "Ujjain": {
+                "District_count": 262990
+            },
+            "Indore": {
+                "District_count": 231007
+            },
+            "Harda": {
+                "District_count": 225414
+            },
+            "Mandsaur": {
+                "District_count": 224879
+            },
+            "Ratlam": {
+                "District_count": 224043
+            },
+            "Shivpuri": {
+                "District_count": 220392
+            },
+            "Khargone": {
+                "District_count": 217914
+            },
+            "Hoshangabad": {
+                "District_count": 201483
+            },
+            "Vidisha": {
+                "District_count": 192099
+            },
+            "Sehore": {
+                "District_count": 186825
+            },
+            "Guna": {
+                "District_count": 186080
+            },
+            "Raisen": {
+                "District_count": 183508
+            },
+            "Gwalior": {
+                "District_count": 174328
+            },
+            "Neemuch": {
+                "District_count": 151634
+            },
+            "Narsinghpur": {
+                "District_count": 150068
+            },
+            "Jabalpur": {
+                "District_count": 149931
+            },
+            "Chhindwara": {
+                "District_count": 149116
+            },
+            "Morena": {
+                "District_count": 148731
+            },
+            "Bhopal": {
+                "District_count": 144561
+            },
+            "Khandwa": {
+                "District_count": 136933
+            },
+            "Badwani": {
+                "District_count": 129291
+            },
+            "Jhabua": {
+                "District_count": 127242
+            },
+            "Ashoknagar": {
+                "District_count": 108964
+            },
+            "Bhind": {
+                "District_count": 104921
+            },
+            "Sheopur": {
+                "District_count": 102713
+            },
+            "Damoh": {
+                "District_count": 102639
+            },
+            "Chhatarpur": {
+                "District_count": 91372
+            },
+            "Satna": {
+                "District_count": 86150
+            },
+            "Mandla": {
+                "District_count": 78207
+            },
+            "Rewa": {
+                "District_count": 71587
+            },
+            "Seoni": {
+                "District_count": 71438
+            },
+            "Burhanpur": {
+                "District_count": 69944
+            },
+            "Betul": {
+                "District_count": 67492
+            },
+            "Datia": {
+                "District_count": 65679
+            },
+            "Katni": {
+                "District_count": 64202
+            },
+            "Tikamgarh": {
+                "District_count": 57418
+            },
+            "Alirajpur": {
+                "District_count": 56493
+            },
+            "Panna": {
+                "District_count": 52711
+            },
+            "Balaghat": {
+                "District_count": 52145
+            },
+            "Dindori": {
+                "District_count": 49948
+            },
+            "Shehdol": {
+                "District_count": 27789
+            },
+            "Sidhi": {
+                "District_count": 20195
+            },
+            "Umariya": {
+                "District_count": 18572
+            },
+            "Anupur": {
+                "District_count": 14085
+            },
+            "Singroli": {
+                "District_count": 11668
+            },
+            "Agar Malwa": {
+                "District_count": 360
+            }
+        }
+    },
+    "Maharashtra": {
+        "Districts": [
+            "Ahilyanagar",
+            "Ahmednagar",
+            "Akola",
+            "Amarawati",
+            "Beed",
+            "Bhandara",
+            "Buldhana",
+            "Chandrapur",
+            "Chattrapati Sambhajinagar",
+            "Dharashiv",
+            "Dharashiv(Usmanabad)",
+            "Dhule",
+            "Gadchiroli",
+            "Gondiya",
+            "Hingoli",
+            "Jalana",
+            "Jalgaon",
+            "Jalna",
+            "Kolhapur",
+            "Latur",
+            "Mumbai",
+            "Murum",
+            "Nagpur",
+            "Nanded",
+            "Nandurbar",
+            "Nashik",
+            "Palghar",
+            "Parbhani",
+            "Pune",
+            "Raigad",
+            "Ratnagiri",
+            "Sangli",
+            "Satara",
+            "Sholapur",
+            "Solapur",
+            "Thane",
+            "Vashim",
+            "Wardha",
+            "Washim",
+            "Yavatmal"
+        ],
+        "DistrictDetails": {
+            "Pune": {
+                "District_count": 773495
+            },
+            "Ahmednagar": {
+                "District_count": 474147
+            },
+            "Nashik": {
+                "District_count": 447037
+            },
+            "Nagpur": {
+                "District_count": 435609
+            },
+            "Sholapur": {
+                "District_count": 407476
+            },
+            "Mumbai": {
+                "District_count": 338439
+            },
+            "Jalgaon": {
+                "District_count": 326169
+            },
+            "Chattrapati Sambhajinagar": {
+                "District_count": 276402
+            },
+            "Satara": {
+                "District_count": 271663
+            },
+            "Buldhana": {
+                "District_count": 247775
+            },
+            "Amarawati": {
+                "District_count": 224611
+            },
+            "Kolhapur": {
+                "District_count": 204576
+            },
+            "Beed": {
+                "District_count": 157291
+            },
+            "Thane": {
+                "District_count": 142247
+            },
+            "Sangli": {
+                "District_count": 127607
+            },
+            "Dhule": {
+                "District_count": 127311
+            },
+            "Latur": {
+                "District_count": 126552
+            },
+            "Chandrapur": {
+                "District_count": 115411
+            },
+            "Jalana": {
+                "District_count": 107774
+            },
+            "Dharashiv(Usmanabad)": {
+                "District_count": 106588
+            },
+            "Parbhani": {
+                "District_count": 101495
+            },
+            "Akola": {
+                "District_count": 98209
+            },
+            "Yavatmal": {
+                "District_count": 95846
+            },
+            "Vashim": {
+                "District_count": 91309
+            },
+            "Nanded": {
+                "District_count": 87062
+            },
+            "Raigad": {
+                "District_count": 80828
+            },
+            "Wardha": {
+                "District_count": 74404
+            },
+            "Nandurbar": {
+                "District_count": 74310
+            },
+            "Hingoli": {
+                "District_count": 66215
+            },
+            "Bhandara": {
+                "District_count": 52174
+            },
+            "Ratnagiri": {
+                "District_count": 28046
+            },
+            "Gadchiroli": {
+                "District_count": 18984
+            },
+            "Murum": {
+                "District_count": 13865
+            },
+            "Gondiya": {
+                "District_count": 13244
+            },
+            "Ahilyanagar": {
+                "District_count": 7158
+            },
+            "Solapur": {
+                "District_count": 5568
+            },
+            "Dharashiv": {
+                "District_count": 1826
+            },
+            "Palghar": {
+                "District_count": 1762
+            },
+            "Washim": {
+                "District_count": 1311
+            },
+            "Jalna": {
+                "District_count": 1076
+            }
+        }
+    },
+    "Manipur": {
+        "Districts": [
+            "Bishnupur",
+            "Imphal East",
+            "Imphal West",
+            "Kakching",
+            "Thoubal"
+        ],
+        "DistrictDetails": {
+            "Imphal West": {
+                "District_count": 48293
+            },
+            "Imphal East": {
+                "District_count": 44944
+            },
+            "Thoubal": {
+                "District_count": 29746
+            },
+            "Bishnupur": {
+                "District_count": 27417
+            },
+            "Kakching": {
+                "District_count": 5117
+            }
+        }
+    },
+    "Meghalaya": {
+        "Districts": [
+            "East Garo Hills",
+            "East Jaintia Hills",
+            "East Khasi Hills",
+            "Nongpoh (R-Bhoi)",
+            "South Garo Hills",
+            "South West Garo Hills",
+            "South West Khasi Hills",
+            "West Garo Hills",
+            "West Jaintia Hills",
+            "West Khasi Hills"
+        ],
+        "DistrictDetails": {
+            "East Khasi Hills": {
+                "District_count": 74839
+            },
+            "West Garo Hills": {
+                "District_count": 24012
+            },
+            "West Jaintia Hills": {
+                "District_count": 14268
+            },
+            "South West Garo Hills": {
+                "District_count": 6072
+            },
+            "East Jaintia Hills": {
+                "District_count": 3502
+            },
+            "Nongpoh (R-Bhoi)": {
+                "District_count": 3500
+            },
+            "South West Khasi Hills": {
+                "District_count": 2068
+            },
+            "West Khasi Hills": {
+                "District_count": 1978
+            },
+            "South Garo Hills": {
+                "District_count": 1966
+            },
+            "East Garo Hills": {
+                "District_count": 1335
+            }
+        }
+    },
+    "Mizoram": {
+        "Districts": [
+            "Aizawl",
+            "Lungli"
+        ],
+        "DistrictDetails": {
+            "Lungli": {
+                "District_count": 9466
+            },
+            "Aizawl": {
+                "District_count": 5683
+            }
+        }
+    },
+    "NCT of Delhi": {
+        "Districts": [
+            "Delhi"
+        ],
+        "DistrictDetails": {
+            "Delhi": {
+                "District_count": 776415
+            }
+        }
+    },
+    "Nagaland": {
+        "Districts": [
+            "Dimapur",
+            "Kiphire",
+            "Kohima",
+            "Longleng",
+            "Mokokchung",
+            "Mon",
+            "Peren",
+            "Phek",
+            "Tsemenyu",
+            "Tuensang",
+            "Wokha",
+            "Zunheboto"
+        ],
+        "DistrictDetails": {
+            "Dimapur": {
+                "District_count": 27075
+            },
+            "Kohima": {
+                "District_count": 18493
+            },
+            "Mokokchung": {
+                "District_count": 9346
+            },
+            "Wokha": {
+                "District_count": 6249
+            },
+            "Phek": {
+                "District_count": 5312
+            },
+            "Tsemenyu": {
+                "District_count": 5184
+            },
+            "Longleng": {
+                "District_count": 3611
+            },
+            "Zunheboto": {
+                "District_count": 3335
+            },
+            "Kiphire": {
+                "District_count": 3186
+            },
+            "Tuensang": {
+                "District_count": 3175
+            },
+            "Peren": {
+                "District_count": 1937
+            },
+            "Mon": {
+                "District_count": 721
+            }
+        }
+    },
+    "Odisha": {
+        "Districts": [
+            "Angul",
+            "Balasore",
+            "Bargarh",
+            "Bhadrak",
+            "Bolangir",
+            "Boudh",
+            "Cuttack",
+            "Deogarh",
+            "Dhenkanal",
+            "Gajapati",
+            "Ganjam",
+            "Jagatsinghpur",
+            "Jajpur",
+            "Jharsuguda",
+            "Kalahandi",
+            "Kandhamal",
+            "Kendrapara",
+            "Keonjhar",
+            "Khurda",
+            "Koraput",
+            "Malkangiri",
+            "Mayurbhanja",
+            "Nayagarh",
+            "Nowarangpur",
+            "Nuapada",
+            "Puri",
+            "Rayagada",
+            "Sambalpur",
+            "Sonepur",
+            "Sundergarh"
+        ],
+        "DistrictDetails": {
+            "Mayurbhanja": {
+                "District_count": 244473
+            },
+            "Dhenkanal": {
+                "District_count": 241133
+            },
+            "Bargarh": {
+                "District_count": 143288
+            },
+            "Kendrapara": {
+                "District_count": 135614
+            },
+            "Boudh": {
+                "District_count": 119736
+            },
+            "Sundergarh": {
+                "District_count": 117979
+            },
+            "Keonjhar": {
+                "District_count": 113548
+            },
+            "Angul": {
+                "District_count": 105005
+            },
+            "Ganjam": {
+                "District_count": 92507
+            },
+            "Bolangir": {
+                "District_count": 91925
+            },
+            "Khurda": {
+                "District_count": 89118
+            },
+            "Balasore": {
+                "District_count": 84464
+            },
+            "Nuapada": {
+                "District_count": 80418
+            },
+            "Jajpur": {
+                "District_count": 78715
+            },
+            "Puri": {
+                "District_count": 77568
+            },
+            "Kalahandi": {
+                "District_count": 73728
+            },
+            "Koraput": {
+                "District_count": 72254
+            },
+            "Cuttack": {
+                "District_count": 70488
+            },
+            "Sambalpur": {
+                "District_count": 64370
+            },
+            "Rayagada": {
+                "District_count": 63868
+            },
+            "Bhadrak": {
+                "District_count": 61836
+            },
+            "Gajapati": {
+                "District_count": 59983
+            },
+            "Nayagarh": {
+                "District_count": 48233
+            },
+            "Sonepur": {
+                "District_count": 45496
+            },
+            "Nowarangpur": {
+                "District_count": 41985
+            },
+            "Malkangiri": {
+                "District_count": 34867
+            },
+            "Deogarh": {
+                "District_count": 29560
+            },
+            "Jagatsinghpur": {
+                "District_count": 28770
+            },
+            "Kandhamal": {
+                "District_count": 21000
+            },
+            "Jharsuguda": {
+                "District_count": 10908
+            }
+        }
+    },
+    "Pondicherry": {
+        "Districts": [
+            "Karaikal",
+            "Pondicherry"
+        ],
+        "DistrictDetails": {
+            "Pondicherry": {
+                "District_count": 66812
+            },
+            "Karaikal": {
+                "District_count": 10024
+            }
+        }
+    },
+    "Punjab": {
+        "Districts": [
+            "Amritsar",
+            "Barnala",
+            "Bhatinda",
+            "Faridkot",
+            "Fatehgarh",
+            "Fazilka",
+            "Ferozpur",
+            "Gurdaspur",
+            "Hoshiarpur",
+            "Jalandhar",
+            "Kapurthala",
+            "Ludhiana",
+            "Mansa",
+            "Moga",
+            "Mohali",
+            "Muktsar",
+            "Nawanshahr",
+            "Pathankot",
+            "Patiala",
+            "Ropar (Rupnagar)",
+            "Sangrur",
+            "Tarntaran",
+            "kapurthala"
+        ],
+        "DistrictDetails": {
+            "Jalandhar": {
+                "District_count": 581297
+            },
+            "Sangrur": {
+                "District_count": 481228
+            },
+            "Ludhiana": {
+                "District_count": 471683
+            },
+            "Hoshiarpur": {
+                "District_count": 464018
+            },
+            "Patiala": {
+                "District_count": 422414
+            },
+            "Ferozpur": {
+                "District_count": 384344
+            },
+            "Gurdaspur": {
+                "District_count": 348518
+            },
+            "Nawanshahr": {
+                "District_count": 314857
+            },
+            "Mohali": {
+                "District_count": 286038
+            },
+            "Fatehgarh": {
+                "District_count": 279278
+            },
+            "Muktsar": {
+                "District_count": 268988
+            },
+            "Fazilka": {
+                "District_count": 247940
+            },
+            "Bhatinda": {
+                "District_count": 247510
+            },
+            "Amritsar": {
+                "District_count": 218649
+            },
+            "Ropar (Rupnagar)": {
+                "District_count": 204908
+            },
+            "Tarntaran": {
+                "District_count": 175183
+            },
+            "Moga": {
+                "District_count": 173271
+            },
+            "Mansa": {
+                "District_count": 172273
+            },
+            "kapurthala": {
+                "District_count": 163997
+            },
+            "Barnala": {
+                "District_count": 152179
+            },
+            "Faridkot": {
+                "District_count": 126208
+            },
+            "Pathankot": {
+                "District_count": 57845
+            },
+            "Kapurthala": {
+                "District_count": 7880
+            }
+        }
+    },
+    "Rajasthan": {
+        "Districts": [
+            "Ajmer",
+            "Alwar",
+            "Anupgarh",
+            "Balotra",
+            "Banswara",
+            "Baran",
+            "Barmer",
+            "Beawar",
+            "Bharatpur",
+            "Bhilwara",
+            "Bikaner",
+            "Bundi",
+            "Chittorgarh",
+            "Churu",
+            "Dausa",
+            "Deedwana Kuchaman",
+            "Deeg",
+            "Dholpur",
+            "Dudu",
+            "Dungarpur",
+            "Ganganagar",
+            "Gangapur City",
+            "Hanumangarh",
+            "Jaipur",
+            "Jaipur Rural",
+            "Jaisalmer",
+            "Jalore",
+            "Jhalawar",
+            "Jhunjhunu",
+            "Jhunjunu",
+            "Jodhpur",
+            "Jodhpur Rural",
+            "Karauli",
+            "Kekri",
+            "Khairthal Tijara",
+            "Kota",
+            "Kotputli- Behror",
+            "Nagaur",
+            "Neem Ka Thana",
+            "Pali",
+            "Phalodi",
+            "Pratapgarh",
+            "Rajasamand",
+            "Rajsamand",
+            "Sanchore",
+            "Sikar",
+            "Sirohi",
+            "Swai Madhopur",
+            "Tonk",
+            "Udaipur"
+        ],
+        "DistrictDetails": {
+            "Ganganagar": {
+                "District_count": 425704
+            },
+            "Ajmer": {
+                "District_count": 315486
+            },
+            "Jaipur": {
+                "District_count": 290307
+            },
+            "Jodhpur": {
+                "District_count": 289356
+            },
+            "Hanumangarh": {
+                "District_count": 257943
+            },
+            "Kota": {
+                "District_count": 243622
+            },
+            "Alwar": {
+                "District_count": 241815
+            },
+            "Chittorgarh": {
+                "District_count": 230857
+            },
+            "Bikaner": {
+                "District_count": 185854
+            },
+            "Udaipur": {
+                "District_count": 146416
+            },
+            "Tonk": {
+                "District_count": 145271
+            },
+            "Baran": {
+                "District_count": 140391
+            },
+            "Dausa": {
+                "District_count": 123729
+            },
+            "Jhalawar": {
+                "District_count": 107350
+            },
+            "Sikar": {
+                "District_count": 106870
+            },
+            "Nagaur": {
+                "District_count": 105141
+            },
+            "Bharatpur": {
+                "District_count": 96642
+            },
+            "Jalore": {
+                "District_count": 82307
+            },
+            "Bundi": {
+                "District_count": 78637
+            },
+            "Swai Madhopur": {
+                "District_count": 66450
+            },
+            "Pali": {
+                "District_count": 59242
+            },
+            "Churu": {
+                "District_count": 45450
+            },
+            "Bhilwara": {
+                "District_count": 45305
+            },
+            "Rajasamand": {
+                "District_count": 38846
+            },
+            "Jhunjunu": {
+                "District_count": 37450
+            },
+            "Barmer": {
+                "District_count": 33340
+            },
+            "Karauli": {
+                "District_count": 24128
+            },
+            "Jaipur Rural": {
+                "District_count": 19094
+            },
+            "Sirohi": {
+                "District_count": 14668
+            },
+            "Anupgarh": {
+                "District_count": 9745
+            },
+            "Banswara": {
+                "District_count": 8046
+            },
+            "Pratapgarh": {
+                "District_count": 8033
+            },
+            "Dungarpur": {
+                "District_count": 6995
+            },
+            "Dholpur": {
+                "District_count": 6266
+            },
+            "Deeg": {
+                "District_count": 4771
+            },
+            "Beawar": {
+                "District_count": 4476
+            },
+            "Khairthal Tijara": {
+                "District_count": 3506
+            },
+            "Jhunjhunu": {
+                "District_count": 1652
+            },
+            "Jodhpur Rural": {
+                "District_count": 3201
+            },
+            "Jaisalmer": {
+                "District_count": 3083
+            },
+            "Kekri": {
+                "District_count": 2628
+            },
+            "Kotputli- Behror": {
+                "District_count": 2567
+            },
+            "Phalodi": {
+                "District_count": 2225
+            },
+            "Neem Ka Thana": {
+                "District_count": 1791
+            },
+            "Rajsamand": {
+                "District_count": 1640
+            },
+            "Deedwana Kuchaman": {
+                "District_count": 1371
+            },
+            "Gangapur City": {
+                "District_count": 1314
+            },
+            "Sanchore": {
+                "District_count": 1030
+            },
+            "Dudu": {
+                "District_count": 967
+            },
+            "Balotra": {
+                "District_count": 925
+            }
+        }
+    },
+    "Sikkim": {
+        "Districts": [
+            "East",
+            "South Sikkim (Namchi)",
+            "West Sikkim (Gyalsing)"
+        ],
+        "DistrictDetails": {
+            "East": {
+                "District_count": 211
+            },
+            "South Sikkim (Namchi)": {
+                "District_count": 60
+            },
+            "West Sikkim (Gyalsing)": {
+                "District_count": 1
+            }
+        }
+    },
+    "Tamil Nadu": {
+        "Districts": [
+            "Ariyalur",
+            "Chengalpattu",
+            "Chennai",
+            "Coimbatore",
+            "Cuddalore",
+            "Dharmapuri",
+            "Dindigul",
+            "Erode",
+            "Kallakuruchi",
+            "Kancheepuram",
+            "Karur",
+            "Krishnagiri",
+            "Madurai",
+            "Nagapattinam",
+            "Nagercoil (Kannyiakumari)",
+            "Namakkal",
+            "Perambalur",
+            "Pudukkottai",
+            "Ramanathapuram",
+            "Ranipet",
+            "Salem",
+            "Sivaganga",
+            "Tenkasi",
+            "Thanjavur",
+            "The Nilgiris",
+            "Theni",
+            "Thiruchirappalli",
+            "Thirunelveli",
+            "Thirupathur",
+            "Thirupur",
+            "Thiruvannamalai",
+            "Thiruvarur",
+            "Thiruvellore",
+            "Tuticorin",
+            "Vellore",
+            "Villupuram",
+            "Virudhunagar"
+        ],
+        "DistrictDetails": {
+            "Salem": {
+                "District_count": 444621
+            },
+            "Coimbatore": {
+                "District_count": 395412
+            },
+            "Villupuram": {
+                "District_count": 395102
+            },
+            "Thiruvannamalai": {
+                "District_count": 317904
+            },
+            "Madurai": {
+                "District_count": 294667
+            },
+            "Vellore": {
+                "District_count": 292249
+            },
+            "Theni": {
+                "District_count": 253205
+            },
+            "Virudhunagar": {
+                "District_count": 230864
+            },
+            "Namakkal": {
+                "District_count": 219234
+            },
+            "Erode": {
+                "District_count": 208756
+            },
+            "Chengalpattu": {
+                "District_count": 195374
+            },
+            "Dharmapuri": {
+                "District_count": 190254
+            },
+            "Thiruchirappalli": {
+                "District_count": 189289
+            },
+            "Krishnagiri": {
+                "District_count": 182692
+            },
+            "Thiruvarur": {
+                "District_count": 163462
+            },
+            "Cuddalore": {
+                "District_count": 155279
+            },
+            "Sivaganga": {
+                "District_count": 155150
+            },
+            "Pudukkottai": {
+                "District_count": 147276
+            },
+            "Dindigul": {
+                "District_count": 144812
+            },
+            "Thanjavur": {
+                "District_count": 140546
+            },
+            "Thirunelveli": {
+                "District_count": 135049
+            },
+            "Thirupur": {
+                "District_count": 124390
+            },
+            "Nagapattinam": {
+                "District_count": 119853
+            },
+            "Karur": {
+                "District_count": 117582
+            },
+            "Tuticorin": {
+                "District_count": 115875
+            },
+            "Kancheepuram": {
+                "District_count": 100175
+            },
+            "The Nilgiris": {
+                "District_count": 92730
+            },
+            "Ramanathapuram": {
+                "District_count": 76173
+            },
+            "Ranipet": {
+                "District_count": 71921
+            },
+            "Thiruvellore": {
+                "District_count": 67162
+            },
+            "Nagercoil (Kannyiakumari)": {
+                "District_count": 65951
+            },
+            "Kallakuruchi": {
+                "District_count": 64513
+            },
+            "Thirupathur": {
+                "District_count": 57595
+            },
+            "Tenkasi": {
+                "District_count": 52752
+            },
+            "Ariyalur": {
+                "District_count": 50556
+            },
+            "Perambalur": {
+                "District_count": 36803
+            },
+            "Chennai": {
+                "District_count": 604
+            }
+        }
+    },
+    "Telangana": {
+        "Districts": [
+            "Adilabad",
+            "Bhadradri Kothagudem",
+            "Hanmakonda",
+            "Hyderabad",
+            "Jagityal",
+            "Jayashankar Bhupalapally",
+            "Karimnagar",
+            "Khammam",
+            "Mahbubnagar",
+            "Medak",
+            "Nalgonda",
+            "Nizamabad",
+            "Rajanna Siricilla",
+            "Ranga Reddy",
+            "Sangareddy",
+            "Siddipet",
+            "Vikarabad",
+            "Warangal"
+        ],
+        "DistrictDetails": {
+            "Hyderabad": {
+                "District_count": 403113
+            },
+            "Mahbubnagar": {
+                "District_count": 197831
+            },
+            "Karimnagar": {
+                "District_count": 188098
+            },
+            "Nalgonda": {
+                "District_count": 187189
+            },
+            "Ranga Reddy": {
+                "District_count": 161553
+            },
+            "Warangal": {
+                "District_count": 149568
+            },
+            "Khammam": {
+                "District_count": 118515
+            },
+            "Medak": {
+                "District_count": 109591
+            },
+            "Adilabad": {
+                "District_count": 86108
+            },
+            "Nizamabad": {
+                "District_count": 85442
+            },
+            "Jagityal": {
+                "District_count": 970
+            },
+            "Bhadradri Kothagudem": {
+                "District_count": 522
+            },
+            "Hanmakonda": {
+                "District_count": 233
+            },
+            "Rajanna Siricilla": {
+                "District_count": 57
+            },
+            "Siddipet": {
+                "District_count": 55
+            },
+            "Jayashankar Bhupalapally": {
+                "District_count": 41
+            },
+            "Sangareddy": {
+                "District_count": 26
+            },
+            "Vikarabad": {
+                "District_count": 25
+            }
+        }
+    },
+    "Tripura": {
+        "Districts": [
+            "Dhalai",
+            "Gomati",
+            "Khowai",
+            "North Tripura",
+            "Sepahijala",
+            "South District",
+            "South Tripura",
+            "Unokoti",
+            "West District"
+        ],
+        "DistrictDetails": {
+            "Sepahijala": {
+                "District_count": 220788
+            },
+            "Khowai": {
+                "District_count": 105898
+            },
+            "North Tripura": {
+                "District_count": 84093
+            },
+            "Dhalai": {
+                "District_count": 73742
+            },
+            "Unokoti": {
+                "District_count": 73146
+            },
+            "South District": {
+                "District_count": 57917
+            },
+            "West District": {
+                "District_count": 53908
+            },
+            "Gomati": {
+                "District_count": 46682
+            },
+            "South Tripura": {
+                "District_count": 4044
+            }
+        }
+    },
+    "Uttar Pradesh": {
+        "Districts": [
+            "Agra",
+            "Aligarh",
+            "Ambedkarnagar",
+            "Amethi",
+            "Amroha",
+            "Auraiya",
+            "Ayodhya",
+            "Azamgarh",
+            "Badaun",
+            "Baghpat",
+            "Bahraich",
+            "Ballia",
+            "Balrampur",
+            "Banda",
+            "Barabanki",
+            "Bareilly",
+            "Basti",
+            "Bhadohi(Sant Ravi Nagar)",
+            "Bijnor",
+            "Bulandshahar",
+            "Chandauli",
+            "Chitrakut",
+            "Deoria",
+            "Etah",
+            "Etawah",
+            "Farukhabad",
+            "Fatehpur",
+            "Firozabad",
+            "Gautam Budh Nagar",
+            "Ghaziabad",
+            "Ghazipur",
+            "Gonda",
+            "Gorakhpur",
+            "Hamirpur",
+            "Hapur",
+            "Hardoi",
+            "Hathras",
+            "Jalaun (Orai)",
+            "Jaunpur",
+            "Jhansi",
+            "Kannuj",
+            "Kanpur",
+            "Kanpur Dehat",
+            "Kasganj",
+            "Kaushambi",
+            "Khiri (Lakhimpur)",
+            "Kushinagar",
+            "Lakhimpur",
+            "Lalitpur",
+            "Lucknow",
+            "Maharajganj",
+            "Mahoba",
+            "Mainpuri",
+            "Mathura",
+            "Mau(Maunathbhanjan)",
+            "Meerut",
+            "Mirzapur",
+            "Muzaffarnagar",
+            "Pillibhit",
+            "Pratapgarh",
+            "Prayagraj",
+            "Raebarelli",
+            "Rampur",
+            "Saharanpur",
+            "Sambhal",
+            "Sant Kabir Nagar",
+            "Shahjahanpur",
+            "Shamli",
+            "Shravasti",
+            "Siddharth Nagar",
+            "Sitapur",
+            "Sonbhadra",
+            "Unnao",
+            "Varanasi"
+        ],
+        "DistrictDetails": {
+            "Bulandshahar": {
+                "District_count": 558751
+            },
+            "Agra": {
+                "District_count": 385477
+            },
+            "Aligarh": {
+                "District_count": 333204
+            },
+            "Ghaziabad": {
+                "District_count": 315971
+            },
+            "Saharanpur": {
+                "District_count": 288447
+            },
+            "Jhansi": {
+                "District_count": 266860
+            },
+            "Badaun": {
+                "District_count": 252515
+            },
+            "Firozabad": {
+                "District_count": 248200
+            },
+            "Unnao": {
+                "District_count": 243081
+            },
+            "Raebarelli": {
+                "District_count": 236237
+            },
+            "Hardoi": {
+                "District_count": 235819
+            },
+            "Kanpur": {
+                "District_count": 234241
+            },
+            "Muzaffarnagar": {
+                "District_count": 232712
+            },
+            "Jalaun (Orai)": {
+                "District_count": 232136
+            },
+            "Shamli": {
+                "District_count": 229740
+            },
+            "Etawah": {
+                "District_count": 223698
+            },
+            "Fatehpur": {
+                "District_count": 217910
+            },
+            "Ayodhya": {
+                "District_count": 217456
+            },
+            "Sambhal": {
+                "District_count": 215120
+            },
+            "Prayagraj": {
+                "District_count": 211900
+            },
+            "Pillibhit": {
+                "District_count": 211598
+            },
+            "Gorakhpur": {
+                "District_count": 208536
+            },
+            "Jaunpur": {
+                "District_count": 208295
+            },
+            "Farukhabad": {
+                "District_count": 207854
+            },
+            "Meerut": {
+                "District_count": 207514
+            },
+            "Banda": {
+                "District_count": 203641
+            },
+            "Amethi": {
+                "District_count": 199529
+            },
+            "Shahjahanpur": {
+                "District_count": 191097
+            },
+            "Bahraich": {
+                "District_count": 190794
+            },
+            "Bareilly": {
+                "District_count": 188455
+            },
+            "Hamirpur": {
+                "District_count": 187442
+            },
+            "Auraiya": {
+                "District_count": 186783
+            },
+            "Lakhimpur": {
+                "District_count": 186180
+            },
+            "Maharajganj": {
+                "District_count": 183740
+            },
+            "Mathura": {
+                "District_count": 182941
+            },
+            "Sitapur": {
+                "District_count": 182482
+            },
+            "Ballia": {
+                "District_count": 181594
+            },
+            "Bijnor": {
+                "District_count": 180173
+            },
+            "Lucknow": {
+                "District_count": 179259
+            },
+            "Kanpur Dehat": {
+                "District_count": 178613
+            },
+            "Mainpuri": {
+                "District_count": 178072
+            },
+            "Gonda": {
+                "District_count": 169978
+            },
+            "Etah": {
+                "District_count": 167231
+            },
+            "Hathras": {
+                "District_count": 150728
+            },
+            "Amroha": {
+                "District_count": 148788
+            },
+            "Barabanki": {
+                "District_count": 146486
+            },
+            "Rampur": {
+                "District_count": 140725
+            },
+            "Gautam Budh Nagar": {
+                "District_count": 139124
+            },
+            "Varanasi": {
+                "District_count": 128416
+            },
+            "Lalitpur": {
+                "District_count": 121705
+            },
+            "Kannuj": {
+                "District_count": 120691
+            },
+            "Hapur": {
+                "District_count": 119487
+            },
+            "Mirzapur": {
+                "District_count": 118551
+            },
+            "Balrampur": {
+                "District_count": 116667
+            },
+            "Deoria": {
+                "District_count": 114121
+            },
+            "Baghpat": {
+                "District_count": 112231
+            },
+            "Azamgarh": {
+                "District_count": 112120
+            },
+            "Pratapgarh": {
+                "District_count": 103708
+            },
+            "Basti": {
+                "District_count": 103637
+            },
+            "Siddharth Nagar": {
+                "District_count": 99874
+            },
+            "Kasganj": {
+                "District_count": 96013
+            },
+            "Mahoba": {
+                "District_count": 87764
+            },
+            "Ambedkarnagar": {
+                "District_count": 82355
+            },
+            "Khiri (Lakhimpur)": {
+                "District_count": 78331
+            },
+            "Sonbhadra": {
+                "District_count": 77436
+            },
+            "Chitrakut": {
+                "District_count": 75381
+            },
+            "Chandauli": {
+                "District_count": 67280
+            },
+            "Mau(Maunathbhanjan)": {
+                "District_count": 61116
+            },
+            "Kushinagar": {
+                "District_count": 39649
+            },
+            "Sant Kabir Nagar": {
+                "District_count": 36859
+            },
+            "Bhadohi(Sant Ravi Nagar)": {
+                "District_count": 35705
+            },
+            "Shravasti": {
+                "District_count": 33487
+            },
+            "Kaushambi": {
+                "District_count": 24991
+            },
+            "Ghazipur": {
+                "District_count": 14195
+            }
+        }
+    },
+    "Uttarakhand": {
+        "Districts": [
+            "Champawat",
+            "Dehradoon",
+            "Garhwal (Pauri)",
+            "Haridwar",
+            "Nanital",
+            "Udhamsinghnagar"
+        ],
+        "DistrictDetails": {
+            "Udhamsinghnagar": {
+                "District_count": 17863
+            },
+            "Dehradoon": {
+                "District_count": 9890
+            },
+            "Haridwar": {
+                "District_count": 9017
+            },
+            "Nanital": {
+                "District_count": 2933
+            },
+            "Garhwal (Pauri)": {
+                "District_count": 2275
+            },
+            "Champawat": {
+                "District_count": 202
+            }
+        }
+    },
+    "Uttrakhand": {
+        "Districts": [
+            "Champawat",
+            "Dehradoon",
+            "Garhwal (Pauri)",
+            "Haridwar",
+            "Nanital",
+            "UdhamSinghNagar"
+        ],
+        "DistrictDetails": {
+            "UdhamSinghNagar": {
+                "District_count": 280946
+            },
+            "Dehradoon": {
+                "District_count": 213490
+            },
+            "Haridwar": {
+                "District_count": 160889
+            },
+            "Nanital": {
+                "District_count": 105124
+            },
+            "Garhwal (Pauri)": {
+                "District_count": 51488
+            },
+            "Champawat": {
+                "District_count": 5946
+            }
+        }
+    },
+    "West Bengal": {
+        "Districts": [
+            "Alipurduar",
+            "Bankura",
+            "Birbhum",
+            "Burdwan",
+            "Coochbehar",
+            "Dakshin Dinajpur",
+            "Darjeeling",
+            "Hooghly",
+            "Howrah",
+            "Jalpaiguri",
+            "Jhargram",
+            "Kalimpong",
+            "Kolkata",
+            "Malda",
+            "Medinipur(E)",
+            "Medinipur(W)",
+            "Murshidabad",
+            "Nadia",
+            "North 24 Parganas",
+            "Paschim Bardhaman",
+            "Purba Bardhaman",
+            "Puruliya",
+            "Sounth 24 Parganas",
+            "Uttar Dinajpur"
+        ],
+        "DistrictDetails": {
+            "Coochbehar": {
+                "District_count": 254781
+            },
+            "Purba Bardhaman": {
+                "District_count": 249267
+            },
+            "Nadia": {
+                "District_count": 197321
+            },
+            "Bankura": {
+                "District_count": 166853
+            },
+            "Birbhum": {
+                "District_count": 160502
+            },
+            "Kolkata": {
+                "District_count": 158466
+            },
+            "Jalpaiguri": {
+                "District_count": 151170
+            },
+            "Hooghly": {
+                "District_count": 128613
+            },
+            "Medinipur(E)": {
+                "District_count": 122981
+            },
+            "Murshidabad": {
+                "District_count": 117584
+            },
+            "Medinipur(W)": {
+                "District_count": 114636
+            },
+            "Puruliya": {
+                "District_count": 114339
+            },
+            "Malda": {
+                "District_count": 112008
+            },
+            "Paschim Bardhaman": {
+                "District_count": 111624
+            },
+            "North 24 Parganas": {
+                "District_count": 98745
+            },
+            "Darjeeling": {
+                "District_count": 98585
+            },
+            "Howrah": {
+                "District_count": 96851
+            },
+            "Sounth 24 Parganas": {
+                "District_count": 89840
+            },
+            "Dakshin Dinajpur": {
+                "District_count": 82658
+            },
+            "Alipurduar": {
+                "District_count": 74809
+            },
+            "Uttar Dinajpur": {
+                "District_count": 46098
+            },
+            "Jhargram": {
+                "District_count": 23570
+            },
+            "Kalimpong": {
+                "District_count": 18351
+            },
+            "Burdwan": {
+                "District_count": 5566
+            }
+        }
+    }
+}
